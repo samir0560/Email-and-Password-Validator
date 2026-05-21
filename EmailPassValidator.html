@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    form{
+        width: 300px;
+        margin: 100px auto;
+        padding: 20px;
+        border: 2px solid rgb(107, 13, 13);
+        text-align: center;
+        border-radius: 8%;
+    }
+    </style>
+</head>
+<body>
+    <form action="">
+        <div>
+        <input type="email" id="email" placeholder="Enter your email"> <br> <br>
+        <small id="erroremail"></small>
+        </div>
+        <div>
+        <input type="password" id="pass" placeholder="Enter your passsword"> <br> <br>
+        <small id="errorpassword"></small>
+        </div>
+        <button type="submit">Validate</button>
+        <p id="success"></p>
+        </form>
+        <script src="EmailPassValidator.js"></script>
+</body>
+</html>
